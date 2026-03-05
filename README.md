@@ -7,7 +7,7 @@ Este repositorio contiene una serie de ejercicios desarrollados en Python con us
 
 El proyecto resuelve los siguientes problemas:
 
-1. **Suma de 1 a N**: Cálculo de la suma acumulada de números enteros.
+1. **Suma de 1 a N**
 2. **Tablas de Multiplicar**
 3. **Contador de Vocales**
 4. **Promedio de Notas**
